@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "830378841726",
+    "project_id": "microbitmaze",
+    "storage_bucket": "microbitmaze.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:830378841726:android:8c15c67937c3c7a5dc6a2f",
+        "android_client_info": {
+          "package_name": "com.example.microbitproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCv2XzL9d3Cq5X25Mxcz5Lr_GjIJOYCgPE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
